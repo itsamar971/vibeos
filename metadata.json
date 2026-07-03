@@ -1,0 +1,8 @@
+{
+  "name": "Vibe OS",
+  "description": "Vibe OS remembers the vibe. A local-first, memory-grounded workspace and AI co-pilot for elite founders. Includes validation matrices, custom code roadmaps, an interactive prompt studio, and a retrieval-grounded conversational copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-neon-lime: #CCFF00;          /* Premium Neon Lime */
+  --color-electric-cyan: #00FFCC;      /* Cyber Teal */
+  --color-neon-purple: #8B5CF6;        /* Deep Neon Violet */
+  --color-vibrant-magenta: #FF007F;     /* Neon Rose accent */
+  --color-deep-charcoal: #050705;      /* Premium deep forest-black */
+  --color-mid-grey: #8A929B;
+  
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-deep-charcoal);
+    color: #FFFFFF;
+  }
+}
+
+.font-serif {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.font-sans {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", monospace;
+}
+
+/* Custom glow effects */
+.glow-lime {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.4), 0 0 6px rgba(204, 255, 0, 0.08);
+}
+
+.glow-cyan {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.4), 0 0 6px rgba(0, 255, 204, 0.08);
+}
+
+.glow-purple {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.4), 0 0 6px rgba(139, 92, 246, 0.08);
+}
+
+.glow-magenta {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.4), 0 0 6px rgba(255, 0, 127, 0.08);
+}
+
+.glow-aura {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4), 0 0 10px rgba(204, 255, 0, 0.1);
+}
+
+.glow-vibe {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4), 0 0 10px rgba(204, 255, 0, 0.1);
+}
+
+.glow-lime-strong {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.5), 0 0 12px rgba(204, 255, 0, 0.15);
+}
+
+.text-glow-lime {
+  text-shadow: none;
+}
+
+.text-glow-purple {
+  text-shadow: none;
+}
+
+.text-glow-cyan {
+  text-shadow: none;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+@media print {
+  html, body {
+    background-color: #FFFFFF !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-only {
+    display: block !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}
+
